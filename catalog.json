@@ -1,0 +1,597 @@
+{
+  "entries" : [
+    {
+      "author" : "Ellesmere",
+      "category" : "整合界面",
+      "chineseName" : "EllesmereUI 现代整合界面",
+      "chineseSummary" : "轻量高性能的现代魔兽整合界面套件，覆盖动作条、姓名板、团队框架与无限服专属模块",
+      "curseProjectID" : "1477613",
+      "githubRepo" : "EllesmereGaming\/EllesmereUI",
+      "isFeatured" : true,
+      "keywords" : [
+        "整合",
+        "界面",
+        "动作条",
+        "姓名板",
+        "团队框架",
+        "eui",
+        "ellesmere",
+        "无限服"
+      ],
+      "primaryFolder" : "EllesmereUI",
+      "supportedFlavors" : [
+        "forever",
+        "retail"
+      ],
+      "wagoID" : "ZKbxbRN1"
+    },
+    {
+      "author" : "Polestar",
+      "category" : "任务练级",
+      "chineseName" : "Polestar 无限服练级指南",
+      "chineseSummary" : "《魔兽世界：无限》专属练级路线规划、地面指引、任务数据库与副本掉落速查",
+      "githubRepo" : "Polestar-Guides\/polestar",
+      "isFeatured" : true,
+      "keywords" : [
+        "练级",
+        "任务",
+        "导航",
+        "攻略",
+        "无限服",
+        "向导",
+        "路线",
+        "forever"
+      ],
+      "primaryFolder" : "Polestar",
+      "supportedFlavors" : [
+        "forever"
+      ]
+    },
+    {
+      "author" : "OpenMap Team",
+      "category" : "地图导航",
+      "chineseName" : "OpenMap 世界地图增强",
+      "chineseSummary" : "优化大地图缩放、探索迷雾显示与坐标浏览体验，官方提供无限服与正式服双版本包",
+      "githubRepo" : "openmap-world\/openmap",
+      "isFeatured" : true,
+      "keywords" : [
+        "地图",
+        "迷雾",
+        "坐标",
+        "无限服",
+        "openmap"
+      ],
+      "primaryFolder" : "OpenMap",
+      "supportedFlavors" : [
+        "forever",
+        "retail"
+      ]
+    },
+    {
+      "author" : "thunder426",
+      "category" : "任务练级",
+      "chineseName" : "ForeverLevelingBiS 无限服毕业装",
+      "chineseSummary" : "无限服各职业练级阶段与满级前最佳装备来源（任务\/地下城\/专业）速查指南",
+      "githubRepo" : "thunder426\/ForeverLevelingBiS-releases",
+      "isFeatured" : true,
+      "keywords" : [
+        "毕业装",
+        "装备",
+        "bis",
+        "无限服",
+        "掉落",
+        "配装"
+      ],
+      "primaryFolder" : "ForeverLevelingBiS",
+      "supportedFlavors" : [
+        "forever"
+      ]
+    },
+    {
+      "author" : "fallenguards",
+      "category" : "任务练级",
+      "chineseName" : "EasyFind 无限服装备速查扩展",
+      "chineseSummary" : "配合 ForeverLevelingBiS 快速定位装备出处与掉落 Boss 的便捷查询模块",
+      "githubRepo" : "fallenguards\/EasyFind_ForeverLevelingBiS",
+      "isFeatured" : false,
+      "keywords" : [
+        "毕业装",
+        "速查",
+        "bis",
+        "无限服",
+        "easyfind"
+      ],
+      "primaryFolder" : "EasyFind_ForeverLevelingBiS",
+      "supportedFlavors" : [
+        "forever"
+      ]
+    },
+    {
+      "author" : "Tukui \/ Elv",
+      "category" : "整合界面",
+      "chineseName" : "ElvUI 全能界面整合",
+      "chineseSummary" : "经典的模块化全界面替换套件，覆盖动作条、单位框体、背包与聊天框（已适配无限服 1.60.1）",
+      "isFeatured" : true,
+      "keywords" : [
+        "整合",
+        "界面",
+        "elvui",
+        "全能",
+        "无限服"
+      ],
+      "primaryFolder" : "ElvUI",
+      "supportedFlavors" : [
+        "forever",
+        "retail",
+        "classic",
+        "classicEra"
+      ],
+      "tukuiSlug" : "elvui",
+      "websiteURL" : "https:\/\/tukui.org\/elvui"
+    },
+    {
+      "author" : "Tukz",
+      "category" : "整合界面",
+      "chineseName" : "Tukui 极简整合界面",
+      "chineseSummary" : "极简低占用的魔兽世界全界面美化套件",
+      "isFeatured" : false,
+      "keywords" : [
+        "整合",
+        "界面",
+        "极简",
+        "tukui"
+      ],
+      "primaryFolder" : "Tukui",
+      "supportedFlavors" : [
+        "forever",
+        "retail",
+        "classic",
+        "classicEra"
+      ],
+      "tukuiSlug" : "tukui",
+      "websiteURL" : "https:\/\/tukui.org\/tukui"
+    },
+    {
+      "author" : "Tuller",
+      "category" : "战斗界面",
+      "chineseName" : "OmniCC 技能冷却数字",
+      "chineseSummary" : "在动作条和技能图标上清晰显示冷却倒计时数字与结束闪光提示",
+      "curseProjectID" : "13525",
+      "githubRepo" : "tullamods\/OmniCC",
+      "isFeatured" : false,
+      "keywords" : [
+        "冷却",
+        "cd",
+        "倒计时",
+        "omnicc"
+      ],
+      "primaryFolder" : "OmniCC",
+      "supportedFlavors" : [
+        "forever",
+        "retail",
+        "classic",
+        "classicEra"
+      ]
+    },
+    {
+      "author" : "Siweia",
+      "category" : "整合界面",
+      "chineseName" : "NDui 国风轻量整合界面",
+      "chineseSummary" : "深受国服玩家喜爱的极简扁平化轻量整合界面，开箱即用低内存占用",
+      "githubRepo" : "siweia\/NDui",
+      "isFeatured" : true,
+      "keywords" : [
+        "整合",
+        "界面",
+        "国服",
+        "轻量",
+        "ndui"
+      ],
+      "primaryFolder" : "NDui",
+      "supportedFlavors" : [
+        "retail",
+        "classic",
+        "classicEra"
+      ]
+    },
+    {
+      "author" : "Tercioo",
+      "category" : "战斗界面",
+      "chineseName" : "Plater 姓名板增强",
+      "chineseSummary" : "高度可定制的敌我血条与姓名板插件，支持施法条高亮、仇恨染色与模组扩展",
+      "curseProjectID" : "100545",
+      "githubRepo" : "Tercioo\/Plater-Nameplates",
+      "isFeatured" : true,
+      "keywords" : [
+        "血条",
+        "姓名板",
+        "仇恨",
+        "施法条",
+        "plater"
+      ],
+      "primaryFolder" : "Plater",
+      "supportedFlavors" : [
+        "retail",
+        "classic",
+        "classicEra"
+      ]
+    },
+    {
+      "author" : "enderneko",
+      "category" : "团队治疗",
+      "chineseName" : "Cell 团队框架",
+      "chineseSummary" : "流畅高颜值的现代化小队\/团队框架，内置点击施法、减益高亮与治疗预测",
+      "curseProjectID" : "381260",
+      "githubRepo" : "enderneko\/Cell",
+      "isFeatured" : true,
+      "keywords" : [
+        "治疗",
+        "团队框架",
+        "小队框架",
+        "点击施法",
+        "cell"
+      ],
+      "primaryFolder" : "Cell",
+      "supportedFlavors" : [
+        "retail",
+        "classic",
+        "classicEra"
+      ]
+    },
+    {
+      "author" : "MysticalOS",
+      "category" : "副本首领",
+      "chineseName" : "DBM 首领技能警报",
+      "chineseSummary" : "Deadly Boss Mods 首领技能计时条、语音倒数与危险警报",
+      "curseProjectID" : "3358",
+      "githubRepo" : "DeadlyBossMods\/DeadlyBossMods",
+      "isFeatured" : true,
+      "keywords" : [
+        "副本",
+        "boss",
+        "警报",
+        "计时条",
+        "dbm"
+      ],
+      "primaryFolder" : "DBM-Core",
+      "supportedFlavors" : [
+        "retail",
+        "classic",
+        "classicEra"
+      ]
+    },
+    {
+      "author" : "Funkydude",
+      "category" : "副本首领",
+      "chineseName" : "BigWigs 团本首领计时",
+      "chineseSummary" : "轻量精准的团队副本首领技能计时条与提示插件",
+      "curseProjectID" : "2382",
+      "githubRepo" : "BigWigsMods\/BigWigs",
+      "isFeatured" : false,
+      "keywords" : [
+        "副本",
+        "boss",
+        "计时条",
+        "bigwigs",
+        "bw"
+      ],
+      "primaryFolder" : "BigWigs",
+      "supportedFlavors" : [
+        "retail",
+        "classic",
+        "classicEra"
+      ]
+    },
+    {
+      "author" : "Funkydude",
+      "category" : "副本首领",
+      "chineseName" : "LittleWigs 五人本首领模块",
+      "chineseSummary" : "BigWigs 官方五人地下城与大秘境首领技能提示扩展包",
+      "githubRepo" : "BigWigsMods\/LittleWigs",
+      "isFeatured" : false,
+      "keywords" : [
+        "大秘境",
+        "五人本",
+        "副本",
+        "bigwigs",
+        "littlewigs"
+      ],
+      "primaryFolder" : "LittleWigs",
+      "supportedFlavors" : [
+        "retail",
+        "classic"
+      ]
+    },
+    {
+      "author" : "Funkydude",
+      "category" : "副本首领",
+      "chineseName" : "Capping 战场计时条",
+      "chineseSummary" : "精准显示战场占点、资源倒计时与 PVP 进度计时条",
+      "githubRepo" : "BigWigsMods\/Capping",
+      "isFeatured" : false,
+      "keywords" : [
+        "战场",
+        "pvp",
+        "计时条",
+        "capping"
+      ],
+      "primaryFolder" : "Capping",
+      "supportedFlavors" : [
+        "retail",
+        "classic",
+        "classicEra"
+      ]
+    },
+    {
+      "author" : "Questie Team",
+      "category" : "任务练级",
+      "chineseName" : "Questie 怀旧任务指引",
+      "chineseSummary" : "在世界地图与小地图标记可接任务、任务目标与交任务位置",
+      "curseProjectID" : "334354",
+      "githubRepo" : "Questie\/Questie",
+      "isFeatured" : false,
+      "keywords" : [
+        "任务",
+        "地图",
+        "练级",
+        "questie"
+      ],
+      "primaryFolder" : "Questie",
+      "supportedFlavors" : [
+        "classic",
+        "classicEra"
+      ]
+    },
+    {
+      "author" : "Nevcairiel",
+      "category" : "战斗界面",
+      "chineseName" : "Bartender4 动作条增强",
+      "chineseSummary" : "高度自由的动作条排版、缩放、显隐与快速键位绑定插件",
+      "githubRepo" : "Nevcairiel\/Bartender4",
+      "isFeatured" : false,
+      "keywords" : [
+        "动作条",
+        "快捷键",
+        "键位",
+        "bt4",
+        "bartender"
+      ],
+      "primaryFolder" : "Bartender4",
+      "supportedFlavors" : [
+        "retail",
+        "classic",
+        "classicEra"
+      ]
+    },
+    {
+      "author" : "Nevcairiel",
+      "category" : "地图导航",
+      "chineseName" : "HandyNotes 地图标记框架",
+      "chineseSummary" : "在地图上展示宝箱、稀有精英、传送门与世界事件标记的核心框架",
+      "curseProjectID" : "15058",
+      "githubRepo" : "Nevcairiel\/HandyNotes",
+      "isFeatured" : false,
+      "keywords" : [
+        "地图",
+        "宝箱",
+        "稀有",
+        "标记",
+        "handynotes"
+      ],
+      "primaryFolder" : "HandyNotes",
+      "supportedFlavors" : [
+        "retail",
+        "classic",
+        "classicEra"
+      ]
+    },
+    {
+      "author" : "p3lim",
+      "category" : "工具辅助",
+      "chineseName" : "Molinari 一键分解研磨开锁",
+      "chineseSummary" : "按住快捷键点击背包物品即可快速分解、研磨、选矿或开锁",
+      "githubRepo" : "p3lim-wow\/Molinari",
+      "isFeatured" : false,
+      "keywords" : [
+        "分解",
+        "研磨",
+        "选矿",
+        "开锁",
+        "专业",
+        "molinari"
+      ],
+      "primaryFolder" : "Molinari",
+      "supportedFlavors" : [
+        "retail"
+      ]
+    },
+    {
+      "author" : "Stanzilla",
+      "category" : "工具辅助",
+      "chineseName" : "AdvancedInterfaceOptions 隐藏设置",
+      "chineseSummary" : "提供暴雪隐藏 CVar 浏览器、最大镜头距离、浮动战斗文字等高级微调",
+      "githubRepo" : "Stanzilla\/AdvancedInterfaceOptions",
+      "isFeatured" : false,
+      "keywords" : [
+        "设置",
+        "镜头距离",
+        "cvar",
+        "战斗文字",
+        "aio"
+      ],
+      "primaryFolder" : "AdvancedInterfaceOptions",
+      "supportedFlavors" : [
+        "retail",
+        "classic",
+        "classicEra"
+      ]
+    },
+    {
+      "author" : "WeakAuras Team",
+      "category" : "战斗界面",
+      "chineseName" : "WeakAuras (WA) 技能监控",
+      "chineseSummary" : "强大的自定义 Buff、技能冷却与事件图形化监控框架",
+      "curseProjectID" : "65387",
+      "githubRepo" : "WeakAuras\/WeakAuras2",
+      "isFeatured" : false,
+      "keywords" : [
+        "wa",
+        "监控",
+        "字符串",
+        "技能监控",
+        "weakauras"
+      ],
+      "primaryFolder" : "WeakAuras",
+      "supportedFlavors" : [
+        "retail",
+        "classic",
+        "classicEra"
+      ],
+      "warningNote" : "提示：无限服官方禁用 WA 自动化运算类插件，仅建议正式服或怀旧服安装"
+    },
+    {
+      "author" : "Jaliborc",
+      "category" : "背包物品",
+      "chineseName" : "Bagnon 整合背包",
+      "chineseSummary" : "将所有背包、银行和公会银行合并为单一窗口，支持搜索与离线角色背包查看",
+      "curseProjectID" : "4459",
+      "isFeatured" : false,
+      "keywords" : [
+        "背包",
+        "银行",
+        "仓库",
+        "物品",
+        "bagnon",
+        "无限服"
+      ],
+      "primaryFolder" : "Bagnon",
+      "supportedFlavors" : [
+        "forever",
+        "retail",
+        "classic",
+        "classicEra"
+      ],
+      "websiteURL" : "https:\/\/www.curseforge.com\/wow\/addons\/bagnon"
+    },
+    {
+      "author" : "Jaliborc",
+      "category" : "背包物品",
+      "chineseName" : "Scrap 垃圾自动售卖",
+      "chineseSummary" : "与商人对话时自动售卖灰色垃圾与自定义白绿装，并支持自动修装",
+      "curseProjectID" : "15241",
+      "isFeatured" : false,
+      "keywords" : [
+        "卖垃圾",
+        "自动售卖",
+        "修装备",
+        "垃圾",
+        "scrap",
+        "无限服"
+      ],
+      "primaryFolder" : "Scrap",
+      "supportedFlavors" : [
+        "forever",
+        "retail",
+        "classic",
+        "classicEra"
+      ],
+      "websiteURL" : "https:\/\/www.curseforge.com\/wow\/addons\/scrap"
+    },
+    {
+      "author" : "plusmouse",
+      "category" : "商业拍卖",
+      "chineseName" : "Auctionator 拍卖行助手",
+      "chineseSummary" : "简洁高效的拍卖行购物清单、一键上架、压价检测与历史物价提示",
+      "curseProjectID" : "27770",
+      "isFeatured" : false,
+      "keywords" : [
+        "拍卖",
+        "拍卖行",
+        "物价",
+        "扫拍",
+        "ah",
+        "auctionator",
+        "无限服"
+      ],
+      "primaryFolder" : "Auctionator",
+      "supportedFlavors" : [
+        "forever",
+        "retail",
+        "classic",
+        "classicEra"
+      ],
+      "websiteURL" : "https:\/\/www.curseforge.com\/wow\/addons\/auctionator"
+    },
+    {
+      "author" : "Tercioo",
+      "category" : "战斗统计",
+      "chineseName" : "Details! 伤害统计",
+      "chineseSummary" : "实时统计伤害、治疗、打断与死亡回放的专业战斗数据面板",
+      "curseProjectID" : "61284",
+      "isFeatured" : false,
+      "keywords" : [
+        "伤害",
+        "秒伤",
+        "dps",
+        "治疗统计",
+        "伤害统计",
+        "details"
+      ],
+      "primaryFolder" : "Details",
+      "supportedFlavors" : [
+        "retail",
+        "classic",
+        "classicEra"
+      ],
+      "websiteURL" : "https:\/\/www.curseforge.com\/wow\/addons\/details"
+    },
+    {
+      "author" : "Zensunim",
+      "category" : "副本首领",
+      "chineseName" : "GTFO 踩水站火警报",
+      "chineseSummary" : "当角色站在地板伤害技能或毒水中时立即发出醒目音效提醒",
+      "curseProjectID" : "21258",
+      "isFeatured" : false,
+      "keywords" : [
+        "警报",
+        "踩水",
+        "地板技能",
+        "音效",
+        "gtfo"
+      ],
+      "primaryFolder" : "GTFO",
+      "supportedFlavors" : [
+        "retail",
+        "classic",
+        "classicEra"
+      ],
+      "websiteURL" : "https:\/\/www.curseforge.com\/wow\/addons\/gtfo"
+    },
+    {
+      "author" : "Leatrix",
+      "category" : "工具辅助",
+      "chineseName" : "Leatrix Plus 综合体验优化",
+      "chineseSummary" : "集自动交接任务、自动卖灰修装、快速拾取与界面增强于一体的实用百宝箱",
+      "curseProjectID" : "28735",
+      "isFeatured" : false,
+      "keywords" : [
+        "自动交任务",
+        "快拾",
+        "百宝箱",
+        "leatrix",
+        "无限服"
+      ],
+      "primaryFolder" : "Leatrix_Plus",
+      "supportedFlavors" : [
+        "forever",
+        "retail",
+        "classic",
+        "classicEra"
+      ],
+      "websiteURL" : "https:\/\/www.curseforge.com\/wow\/addons\/leatrix-plus"
+    }
+  ],
+  "replaceAll" : false,
+  "schemaVersion" : 1,
+  "updatedAt" : "2026-12-17T09:38:57Z"
+}
